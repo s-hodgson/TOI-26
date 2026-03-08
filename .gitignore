@@ -1,7 +1,2 @@
-
-# pixi environments
-.pixi
-*.egg-info
-
-pixi.toml
-pixi.lock
+__pycache__/
+*.DS_Store

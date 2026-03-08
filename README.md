@@ -1,7 +1,7 @@
-# Thing of the Internet 2025 - Labs
+# Things of the Internet 2026 - Labs
 
 
-## TOI Labs -  Python Configuration
+## TOI Labs - Python Configuration
 
 In these labs, we will be using Python 3.12 and Jupyter Notebooks.
 
